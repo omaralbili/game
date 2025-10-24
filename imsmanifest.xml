@@ -1,0 +1,133 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_6gnM2HRZ6wm_course_id" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">Edu Games</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="Edu_Games_ORG">
+    <organization identifier="Edu_Games_ORG">
+      <title>Edu Games</title>
+      <item identifier="Edu_Games_SCO" isvisible="true" identifierref="__6gnM2HRZ6wm_course_id_RES">
+        <title>Edu Games</title>
+        <adlcp:masteryscore>80</adlcp:masteryscore>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__6gnM2HRZ6wm_course_id_RES" type="webcontent" href="launcher.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/5Y062SLc6Yk_80_DX1568_DY1568_CX800_CY533.jpg" />
+      <file href="story_content/5xVfs8TSGpJ_44100_48_0.mp3" />
+      <file href="mobile/5YaHjMe7I9r_80_DX1348_DY1348_CX674_CY389.png" />
+      <file href="mobile/5V1sszrmqYV_80_DX810_DY810_CX291_CY506.png" />
+      <file href="story_content/5mDVKHNijMp_44100_48_0.mp3" />
+      <file href="mobile/67lmVMR6RKy_80_P_0_0_1276_897_DX1440_DY1440_CX1133_CY796.png" />
+      <file href="mobile/6fT70tFSJ7e_80_DX1000_DY1000_CX500_CY500.png" />
+      <file href="mobile/5bSyNxYGffx_80_B-10_C40_DX828_DY828_CX595_CY522.png" />
+      <file href="story_content/5ypxb3OjkSQ_44100_48_0.mp3" />
+      <file href="mobile/6Gmh7rVNfwO_FCFDFA_80_B20_C-20_DX240_DY240_CX188_CY188.gif" />
+      <file href="mobile/6hNMTAXNbHd_80_DX304_DY304_CX118_CY239.png" />
+      <file href="mobile/6CkmNAgfscI_80_DX180_DY180_CX141_CY135.png" />
+      <file href="mobile/5bSyNxYGffx_80_B-10_C40_DX828_DY828_CX612_CY537.png" />
+      <file href="mobile/6A7qIEAiXzV_80_DX256_DY256_CX128_CY128.png" />
+      <file href="story_content/5yPfANQpZI0_44100_48_0.mp3" />
+      <file href="story_content/5bI88pRVaT2_44100_48_0.mp3" />
+      <file href="mobile/6CJ60aXeZML_80_DX148_DY148_CX111_CY108.png" />
+      <file href="mobile/5uhzQGGbHvp_80_DX108_DY108_CX84_CY83.png" />
+      <file href="mobile/5osbkWPIHz2_80_DX102_DY102_CX80_CY80.png" />
+      <file href="story_content/video_6bsWQTYt0mv_22_48_218x122.mp4" />
+      <file href="mobile/poster_5VpVg1015x8_video_6bsWQTYt0mv_22_48_218x122.jpg" />
+      <file href="story_content/video_6K77mZoeG1t_22_48_258x198.mp4" />
+      <file href="mobile/poster_6G4EXa27fxV_video_6K77mZoeG1t_22_48_258x198.jpg" />
+      <file href="meta.xml" />
+      <file href="story_content/user.js" />
+      <file href="mobile/Slide5kmWHv4SQBJ.jpg" />
+      <file href="mobile/txt__default_5ggfsmKqOcB.png" />
+      <file href="mobile/Shape5dS7o8MGq6e.png" />
+      <file href="mobile/_default_Hover_Shape5dS7o8MGq6e.png" />
+      <file href="mobile/txt__default_6MrqpGzgyqh.png" />
+      <file href="mobile/txt__default_5WSEd0hwIjQ.png" />
+      <file href="mobile/txt__default_6bSc9428VmY.png" />
+      <file href="mobile/txt__default_6XEJmN3kEIv.png" />
+      <file href="mobile/txt__default_6KZH4vLJZYW.png" />
+      <file href="mobile/txt__default_6YcHJJeMJsU.png" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5bmn7LuHTkK.js" />
+      <file href="html5/data/js/5hyPHJvfVUL.js" />
+      <file href="html5/data/js/5rdJVm0tiI2.js" />
+      <file href="html5/data/js/5Z9K7BZjkhY.js" />
+      <file href="html5/data/js/6b3ka1IHt1Z.js" />
+      <file href="html5/data/js/6c7zK63VSZJ.js" />
+      <file href="html5/data/js/6iC4NY4YVRf.js" />
+      <file href="html5/data/js/6Jhgd5A5F3E.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="launcher.html" />
+      <file href="story_content/external_window.png" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
